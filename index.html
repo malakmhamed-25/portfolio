@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Portfolio of Malak Mohamed ElSayed — Computer and Information Technology Student and Aspiring Cybersecurity Specialist."
+  />
+  <meta name="theme-color" content="#0a0f1a" />
+  <title>Malak Mohamed ElSayed | Aspiring Cybersecurity Specialist</title>
+
+  <!-- Google Fonts: Poppins (Headings), Inter (Body), JetBrains Mono (Tech Badges) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Poppins:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/style.css?v=4" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="Malak Mohamed ElSayed Home">
+        <span class="brand-mark">
+          <img
+            src="images/brand-avatar.jpg"
+            alt="Malak Mohamed ElSayed"
+            decoding="async"
+          />
+        </span>
+        <span class="brand-text">Malak<span class="brand-accent">.sec</span></span>
+      </a>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#focus" class="nav-link">Focus Areas</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Switch to light mode"
+          aria-pressed="false"
+          title="Toggle color theme"
+        >
+          <!-- Sun icon (shown in dark mode to switch to light) -->
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+          <!-- Moon icon (shown in light mode to switch to dark) -->
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+        >
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero section" id="hero" aria-labelledby="hero-name">
+      <div class="hero-backdrop" aria-hidden="true">
+        <div class="cyber-grid"></div>
+        <div class="cyber-glow cyber-glow--primary"></div>
+        <div class="cyber-glow cyber-glow--secondary"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <h1 class="hero-title" id="hero-name">
+            <span class="text-gradient">Malak</span> Mohamed ElSayed
+          </h1>
+
+          <p class="hero-role">
+            Computer and Information Technology Student
+          </p>
+
+          <p class="hero-intro">
+            First-year Computer and Information Technology student driven by a deep passion for Cybersecurity, Artificial Intelligence, and building secure digital systems from the ground up.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>View Projects</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Contact Me</span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-panel reveal" aria-label="Technical profile summary">
+          <div class="terminal-card">
+            <div class="terminal-header">
+              <div class="terminal-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="terminal-title">profile.config</span>
+            </div>
+            <div class="terminal-body">
+              <div class="terminal-line">
+                <span class="t-key">focus</span>
+                <span class="t-sep">:</span>
+                <span class="t-val">Cybersecurity &amp; AI</span>
+              </div>
+              <div class="terminal-line">
+                <span class="t-key">foundation</span>
+                <span class="t-sep">:</span>
+                <span class="t-val">C++ · System Architecture</span>
+              </div>
+              <div class="terminal-line">
+                <span class="t-key">mindset</span>
+                <span class="t-sep">:</span>
+                <span class="t-val">Analytical · Continuous Growth</span>
+              </div>
+              <div class="terminal-divider" aria-hidden="true"></div>
+              <div class="terminal-status">
+                <span class="t-prompt">&gt;</span>
+                <span>Building secure foundations, one system at a time.</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section class="section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-eyebrow">01 / Profile</span>
+          <h2 class="section-title" id="about-heading">About Me</h2>
+        </header>
+
+        <div class="about-grid">
+          <figure class="about-avatar-card reveal">
+            <div class="avatar-frame">
+              <div class="avatar-photo-wrap">
+                <img
+                  class="avatar-photo"
+                  src="images/profile.jpg"
+                  alt="Portrait of Malak Mohamed ElSayed"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+            </div>
+            <figcaption class="avatar-caption">
+              Faculty of Computers &amp; Information Technology
+            </figcaption>
+          </figure>
+
+          <div class="about-content reveal">
+            <p class="about-lead">
+              Understanding how systems operate beneath the surface is the first step toward defending them.
+            </p>
+            <p>
+              My name is <strong>Malak Mohamed ElSayed</strong>, a first-year student at the Faculty of Computers and Information Technology with a solid grounding in computer science fundamentals. Driven by curiosity and persistence, I am actively building my expertise in <strong>Cybersecurity</strong> and <strong>Artificial Intelligence</strong> through hands-on practice and continuous self-learning.
+            </p>
+            <p>
+              My focus is on mastering how software, logic, and hardware interact from the ground up—equipping me to identify vulnerabilities, protect digital infrastructures, and engineer resilient security solutions.
+            </p>
+
+            <dl class="about-highlights">
+              <div class="highlight-item">
+                <dt>Current Focus</dt>
+                <dd>Core CS, C++ Logic &amp; Security Foundations</dd>
+              </div>
+              <div class="highlight-item">
+                <dt>Learning Approach</dt>
+                <dd>Hands-on Labs &amp; Structured Problem-Solving</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section section-alt" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-eyebrow">02 / Capabilities</span>
+          <h2 class="section-title" id="skills-heading">Technical &amp; Core Skills</h2>
+          <p class="section-subtitle">
+            A structured foundation combining programming logic, hardware awareness, and analytical rigor.
+          </p>
+        </header>
+
+        <div class="skills-grid">
+          <!-- Category 1: Programming & Tools -->
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6" />
+                  <polyline points="8 6 2 12 8 18" />
+                </svg>
+              </span>
+              <h3>Programming &amp; Tools</h3>
+            </div>
+            <ul class="skill-list">
+              <li>
+                <span class="skill-name">C++ (Foundational Programming &amp; Logic)</span>
+                <span class="skill-tag">Core</span>
+              </li>
+              <li>
+                <span class="skill-name">Microsoft Visual Studio</span>
+                <span class="skill-tag">IDE</span>
+              </li>
+              <li>
+                <span class="skill-name">Hardware Fundamentals</span>
+                <span class="skill-tag">Systems</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Category 2: Core Interests -->
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                  <circle cx="12" cy="11" r="2.5" />
+                </svg>
+              </span>
+              <h3>Core Interests</h3>
+            </div>
+            <ul class="skill-list">
+              <li>
+                <span class="skill-name">Cybersecurity Principles</span>
+                <span class="skill-tag">Primary</span>
+              </li>
+              <li>
+                <span class="skill-name">Vulnerability Assessment</span>
+                <span class="skill-tag">Security</span>
+              </li>
+              <li>
+                <span class="skill-name">Artificial Intelligence</span>
+                <span class="skill-tag">Explore</span>
+              </li>
+              <li>
+                <span class="skill-name">System Architecture</span>
+                <span class="skill-tag">Systems</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Category 3: Soft Skills -->
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2a7 7 0 0 1 7 7c0 2.6-1.4 4.8-3.5 6-.5.3-.5.8-.5 1.5V18H9v-1.5c0-.7 0-1.2-.5-1.5A7 7 0 0 1 12 2Z" />
+                  <path d="M9 21h6" />
+                </svg>
+              </span>
+              <h3>Soft Skills</h3>
+            </div>
+            <ul class="skill-list">
+              <li>
+                <span class="skill-name">Analytical Thinking &amp; Problem-Solving</span>
+              </li>
+              <li>
+                <span class="skill-name">Teamwork &amp; Independent Execution</span>
+              </li>
+              <li>
+                <span class="skill-name">Adaptability &amp; Healthy Competition</span>
+              </li>
+              <li>
+                <span class="skill-name">Continuous Self-Learning</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-eyebrow">03 / Featured Project</span>
+          <h2 class="section-title" id="projects-heading">Projects</h2>
+          <p class="section-subtitle">
+            Academic team project applying foundational computer science concepts to build a practical web application.
+          </p>
+        </header>
+
+        <article class="project-featured-card reveal">
+          <div class="project-featured-media">
+            <div class="project-logo-ring">
+              <img
+                class="project-logo-img"
+                src="images/plant-doctor.jpg"
+                alt="Plant Doctor — Your Plant, Our Care logo"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <span class="project-media-caption">Plant Doctor · Web Application</span>
+          </div>
+
+          <div class="project-featured-body">
+            <div class="project-top">
+              <span class="project-index" aria-hidden="true">PROJECT // 01</span>
+              <span class="timeline-badge timeline-badge--active">Team Project</span>
+            </div>
+
+            <h3 class="project-featured-title">Plant Doctor</h3>
+            <p class="project-featured-subtitle">Plant Identification &amp; Care Platform</p>
+
+            <p class="project-featured-desc">
+              Plant Doctor is a web-based project designed to help users identify plants, explore plant care information, and learn about common plant diseases and their treatments.
+            </p>
+
+            <div class="project-meta-grid">
+              <div class="project-meta-box">
+                <h4 class="project-meta-heading">Key Features</h4>
+                <ul class="timeline-points project-features-list">
+                  <li>Plant Identification</li>
+                  <li>Plant Care Information</li>
+                  <li>Plant Disease Detection</li>
+                  <li>Treatment Recommendations</li>
+                </ul>
+              </div>
+
+              <div class="project-meta-box">
+                <h4 class="project-meta-heading">Project Details</h4>
+                <dl class="project-details-list">
+                  <div class="project-detail-row">
+                    <dt>Project Type</dt>
+                    <dd>Web Application</dd>
+                  </div>
+                  <div class="project-detail-row">
+                    <dt>Project Category</dt>
+                    <dd>Team Project</dd>
+                  </div>
+                  <div class="project-detail-row">
+                    <dt>Role</dt>
+                    <dd>Student Team Member</dd>
+                  </div>
+                  <div class="project-detail-row">
+                    <dt>Course</dt>
+                    <dd>Introduction to Computer</dd>
+                  </div>
+                  <div class="project-detail-row">
+                    <dt>University</dt>
+                    <dd>Innovation University</dd>
+                  </div>
+                </dl>
+              </div>
+            </div>
+
+            <div class="project-featured-actions">
+              <a
+                href="https://plant-doctor-ddc6efd7.base44.app/diagnose"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+              >
+                <span>Live Demo</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Education & Certifications Section -->
+    <section class="section section-alt" id="education" aria-labelledby="education-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-eyebrow">04 / Academic Journey</span>
+          <h2 class="section-title" id="education-heading">Education &amp; Certifications</h2>
+          <p class="section-subtitle">
+            Building strong academic fundamentals alongside verified technical training.
+          </p>
+        </header>
+
+        <ol class="timeline" aria-label="Education and certifications timeline">
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <article class="timeline-card timeline-card--cert">
+              <div class="timeline-cert-info">
+                <div class="timeline-meta">
+                  <span class="timeline-badge timeline-badge--active">Present</span>
+                  <time class="timeline-period">First-Year Student</time>
+                </div>
+                <h3 class="timeline-title">Faculty of Computers and Information Technology</h3>
+                <p class="timeline-subtitle">Innovation University · Bachelor’s Degree in Computer and Information Technology</p>
+                <ul class="timeline-points">
+                  <li>Focusing on core computer science, programming logic, and system fundamentals.</li>
+                  <li>Actively exploring specialization tracks in Cybersecurity and Artificial Intelligence.</li>
+                </ul>
+                <button
+                  type="button"
+                  class="project-link project-link--btn timeline-cert-action"
+                  data-cert-open
+                  data-modal-src="images/innovation-university.jpg"
+                  data-modal-title="Innovation University — Faculty of Computers and Information Technology"
+                  data-modal-alt="Innovation University Faculty of Computers and Information Technology"
+                  aria-label="Enlarge Innovation University Faculty of Computers and Information Technology image"
+                >
+                  <span>View University Card</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+                  </svg>
+                </button>
+              </div>
+              <button
+                type="button"
+                class="project-media-btn timeline-cert-thumb timeline-cert-thumb--square"
+                data-cert-open
+                data-modal-src="images/innovation-university.jpg"
+                data-modal-title="Innovation University — Faculty of Computers and Information Technology"
+                data-modal-alt="Innovation University Faculty of Computers and Information Technology"
+                aria-label="Enlarge Innovation University Faculty of Computers and Information Technology image"
+              >
+                <img
+                  class="project-thumb"
+                  src="images/innovation-university.jpg"
+                  alt="Innovation University Faculty of Computers and Information Technology"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="project-media-hint">Click to enlarge</span>
+              </button>
+            </article>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <article class="timeline-card timeline-card--cert">
+              <div class="timeline-cert-info">
+                <div class="timeline-meta">
+                  <span class="timeline-badge">Completed</span>
+                  <time class="timeline-period" datetime="2026-12-05">05 Dec 2026 · Certification</time>
+                </div>
+                <h3 class="timeline-title">Cisco Networking Academy</h3>
+                <p class="timeline-subtitle">Computer Hardware Basics (Offered by Innovation University)</p>
+                <ul class="timeline-points">
+                  <li>Gained hands-on knowledge of computer hardware components, assembly, maintenance, and system diagnostics.</li>
+                </ul>
+                <button
+                  type="button"
+                  class="project-link project-link--btn timeline-cert-action"
+                  data-cert-open
+                  aria-label="View full Cisco Networking Academy Computer Hardware Basics Certificate"
+                >
+                  <span>View Certificate</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+                  </svg>
+                </button>
+              </div>
+              <button
+                type="button"
+                class="project-media-btn timeline-cert-thumb"
+                data-cert-open
+                aria-label="Enlarge Cisco Networking Academy Computer Hardware Basics Certificate"
+              >
+                <img
+                  class="project-thumb"
+                  src="images/cisco-hardware-cert.jpg"
+                  alt="Cisco Networking Academy Computer Hardware Basics Certificate awarded to Malak Mohamed Elsayed Tawfik Abdelmaqsoud"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="project-media-hint">Click to enlarge certificate</span>
+              </button>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Focus Areas Section -->
+    <section class="section" id="focus" aria-labelledby="focus-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-eyebrow">05 / Core Strengths</span>
+          <h2 class="section-title" id="focus-heading">Focus Areas</h2>
+          <p class="section-subtitle">
+            Key pillars shaping my daily learning, coding practice, and technical development.
+          </p>
+        </header>
+
+        <div class="focus-grid">
+          <article class="focus-card reveal">
+            <span class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m18 16 4-4-4-4M6 8l-4 4 4 4M14.5 4l-5 16" />
+              </svg>
+            </span>
+            <h3>Foundational C++ Development</h3>
+            <p>
+              Writing clean, structured, and logical code for academic labs and algorithmic problem-solving applications.
+            </p>
+          </article>
+
+          <article class="focus-card reveal">
+            <span class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2" />
+                <line x1="8" y1="21" x2="16" y2="21" />
+                <line x1="12" y1="17" x2="12" y2="21" />
+              </svg>
+            </span>
+            <h3>Hardware &amp; System Fundamentals</h3>
+            <p>
+              Understanding computer architecture, hardware configuration, assembly workflows, and systematic troubleshooting.
+            </p>
+          </article>
+
+          <article class="focus-card reveal">
+            <span class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                <path d="M12 8v4M12 16h.01" />
+              </svg>
+            </span>
+            <h3>Cybersecurity Exploration</h3>
+            <p>
+              Studying vulnerability identification, threat awareness, and core digital defense principles to protect modern systems.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Career Objective Section -->
+    <section class="section section-compact" id="objective" aria-labelledby="objective-heading">
+      <div class="container">
+        <div class="objective-banner reveal">
+          <div class="objective-label">
+            <span class="status-dot" aria-hidden="true"></span>
+            <h2 id="objective-heading">Career Objective</h2>
+          </div>
+          <blockquote class="objective-quote">
+            “To build a strong career in Cybersecurity by mastering vulnerability identification, system protection, and security solution development—while pursuing international academic and professional opportunities to contribute meaningfully to global digital security.”
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-alt" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-eyebrow">06 / Get In Touch</span>
+          <h2 class="section-title" id="contact-heading">Contact &amp; Connect</h2>
+          <p class="section-subtitle">
+            Open to academic collaborations, cybersecurity learning communities, and mentorship opportunities.
+          </p>
+        </header>
+
+        <div class="contact-grid">
+          <form class="contact-form reveal" id="contact-form" action="#" method="post">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-name">Full Name</label>
+                <input
+                  type="text"
+                  id="contact-name"
+                  name="name"
+                  placeholder="Your name"
+                  required
+                  autocomplete="name"
+                />
+              </div>
+              <div class="form-group">
+                <label for="contact-email">Email Address</label>
+                <input
+                  type="email"
+                  id="contact-email"
+                  name="email"
+                  placeholder="you@example.com"
+                  required
+                  autocomplete="email"
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-subject">Subject</label>
+              <input
+                type="text"
+                id="contact-subject"
+                name="subject"
+                placeholder="Collaboration, inquiry, or mentorship"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea
+                id="contact-message"
+                name="message"
+                rows="5"
+                placeholder="Write your message here..."
+                required
+              ></textarea>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-primary">
+                <span>Send Message</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="22" y1="2" x2="11" y2="13" />
+                  <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                </svg>
+              </button>
+              <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+
+          <aside class="social-panel reveal" aria-label="Social media profiles">
+            <div class="social-panel-inner">
+              <h3>Connect Online</h3>
+              <p>
+                Follow my academic journey, technical notes, and upcoming projects across these platforms.
+              </p>
+
+              <ul class="social-links">
+                <li>
+                  <a href="https://www.linkedin.com/in/malak-mohamed-81aa40454?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="social-card">
+                    <span class="social-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                        <rect x="2" y="9" width="4" height="12" />
+                        <circle cx="4" cy="4" r="2" />
+                      </svg>
+                    </span>
+                    <span class="social-meta">
+                      <strong>LinkedIn</strong>
+                      <span>Professional Network</span>
+                    </span>
+                    <span class="social-arrow" aria-hidden="true">&rarr;</span>
+                  </a>
+                </li>
+
+                <li>
+                  <a href="https://github.com/malakmhamed-25" target="_blank" rel="noopener noreferrer" class="social-card">
+                    <span class="social-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+                        <path d="M9 18c-4.51 2-5-2-7-2" />
+                      </svg>
+                    </span>
+                    <span class="social-meta">
+                      <strong>GitHub</strong>
+                      <span>Code &amp; Practical Labs</span>
+                    </span>
+                    <span class="social-arrow" aria-hidden="true">&rarr;</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        &copy; <span id="current-year">2026</span> Malak Mohamed ElSayed. All rights reserved.
+      </p>
+      <a href="#hero" class="back-to-top" aria-label="Back to top">
+        <span>Back to top</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 19V5M5 12l7-7 7 7" />
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Certificate Lightbox Modal -->
+  <dialog class="cert-modal" id="cert-modal" aria-labelledby="cert-modal-title">
+    <div class="cert-modal-card">
+      <div class="cert-modal-head">
+        <h3 class="cert-modal-title" id="cert-modal-title">
+          Cisco Networking Academy — Computer Hardware Basics
+        </h3>
+        <button
+          type="button"
+          class="cert-modal-close"
+          id="cert-modal-close"
+          aria-label="Close certificate preview"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+      <div class="cert-modal-body">
+        <img
+          id="cert-modal-img"
+          src="images/cisco-hardware-cert.jpg"
+          alt="Cisco Networking Academy Computer Hardware Basics Certificate awarded to Malak Mohamed Elsayed Tawfik Abdelmaqsoud"
+        />
+      </div>
+    </div>
+  </dialog>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
